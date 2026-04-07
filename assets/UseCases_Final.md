@@ -1,5 +1,5 @@
 # Use Cases — Gestion Troupeau Bovin
-**Version Finale · 5 modules · 25 cas d'utilisation · 5 acteurs**
+**MVP · 5 modules · 22 cas d'utilisation · 4 acteurs**
 
 ---
 
@@ -7,7 +7,6 @@
 
 | Acteur | Rôle |
 |--------|------|
-| **Super Admin** | Journal d'activité, audit complet, accès tous modules |
 | **Administrateur** | Paramétrage, races, utilisateurs, seuils système |
 | **Responsable ferme** | Suivi quotidien — animaux, stock, pesées, rations |
 | **Vétérinaire** | Traitements, santé, délais de retrait |
@@ -56,7 +55,7 @@
 
 ### UC-08 · Gérer le stock (aliments + médicaments) *(core)*
 - **Acteur :** Responsable
-- **Description :** Ajouter un article avec quantité, unité, prix d'achat et date de péremption. Mise à jour après consommation ou réapprovisionnement. Historique des mouvements conservé.
+- **Description :** Ajouter un article avec quantité, unité, prix d'achat et date de péremption. Mise à jour après consommation ou réapprovisionnement.
 - **Relation :** `«extend»` Alerte stock faible
 
 ### UC-09 · Créer et associer une ration *(core)*
@@ -68,14 +67,10 @@
 - **Acteur :** Responsable
 - **Description :** Vue synthétique des niveaux actuels, articles sous le seuil d'alerte et produits proches de la péremption.
 
-### UC-11 · Suivre la consommation alimentaire
-- **Acteur :** Responsable
-- **Description :** Historique des quantités et coûts consommés par parcelle sur une période. Aide à anticiper les achats et calculer le coût total d'une ration sur la durée d'une phase.
-
 ---
 
 ## Module 03 — Santé & Traitements
-> actes médicaux · délai retrait · historique
+> actes médicaux · délai retrait · planification
 
 ### UC-12 · Enregistrer un traitement *(core)*
 - **Acteur :** Vétérinaire, Responsable
@@ -90,10 +85,6 @@
 - **Acteur :** Vétérinaire
 - **Description :** Programmer un vaccin ou déparasitage. Rappel automatique à J-3 et J-1 pour le vétérinaire et le responsable.
 - **Relation :** `«extend»` Alerte traitement à venir
-
-### UC-15 · Consulter l'historique médical
-- **Acteur :** Vétérinaire, Responsable
-- **Description :** Journal complet et non modifiable de tous les actes médicaux par animal. Délais de retrait en cours affichés clairement en haut de fiche.
 
 ---
 
@@ -132,7 +123,7 @@
 
 ### UC-21 · Exporter les données
 - **Acteur :** Responsable, Admin
-- **Description :** Export du registre des animaux, historique des pesées, traitements et coûts en format Excel ou CSV. Périmètre configurable — par lot, parcelle ou période. Requis pour audit et comptabilité.
+- **Description :** Export du registre des animaux, pesées, traitements et coûts en format Excel ou CSV. Périmètre configurable — par lot, parcelle ou période.
 
 ---
 
@@ -152,11 +143,6 @@
 - **Acteur :** Admin
 - **Description :** Configurer les seuils d'alerte (niveau de stock minimal, délai rappel traitement, seuil retard croissance). Choisir les canaux de notification — in-app, email.
 
-### UC-25 · Consulter le journal d'activité *(core)*
-- **Acteur :** Super Admin
-- **Description :** Historique complet de toutes les actions effectuées dans l'application par tous les utilisateurs — qui, quand, quel module, quelle entité affectée, valeurs avant/après modification. Filtrable par utilisateur, rôle, module, type d'action et plage de dates. Export CSV disponible.
-- **Relation :** `«include»` Filtrer & exporter les logs
-
 ---
 
 ## Relations UML
@@ -175,7 +161,6 @@
 | `«extend»` | Planifier un traitement futur | **Alerter traitement à venir** | Rappel automatique à J-3 et J-1 |
 | `«extend»` | Gérer les phases de croissance | **Notifier transition de phase** | Si âge ou poids atteint le seuil suivant |
 | `«extend»` | Tableau de bord KPI | **Exporter les données** | À la demande — périmètre configurable |
-| `«include»` | Consulter le journal d'activité | **Filtrer & exporter les logs** | Filtres par utilisateur, module, action, dates — export CSV |
 
 ---
 
