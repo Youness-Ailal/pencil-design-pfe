@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Youness/.claude/plugins/cache/ui-ux-pro-max-skill/ui-ux-pro-max/2.0.1/**)",
+      "Bash(python scripts/search.py \"SaaS agriculture farm management professional clean\" --design-system -p \"BoviTrack\")",
+      "Bash(python scripts/search.py \"landing page hero features pricing testimonial\" --domain landing)"
+    ]
+  }
+}

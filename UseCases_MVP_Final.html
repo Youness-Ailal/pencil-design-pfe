@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Use Cases Finaux — Gestion Troupeau Bovin</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,600;0,700;1,300&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink:         #1a1714;
+    --muted:       #6b6258;
+    --faint:       #b0a89e;
+    --bg:          #f4f1ec;
+    --surface:     #fdfcf9;
+    --card:        #f9f7f3;
+    --border:      #e0d9d0;
+    --border-soft: #ede8e1;
+    --hover:       #ede8df;
+
+    --amber:       #9a6b1f;
+    --amber-bg:    #fdf4e3;
+    --amber-border:#e8d0a0;
+
+    --green:       #3d6b3a;
+    --green-bg:    #ecf3eb;
+    --green-border:#b8d1b5;
+
+    --clay:        #8b4a35;
+    --clay-bg:     #f7ece8;
+    --clay-border: #d9b5a8;
+
+    --slate:       #2e4f6b;
+    --slate-bg:    #e8f0f7;
+    --slate-border:#a8c0d8;
+
+    --violet:      #5b3f8a;
+    --violet-bg:   #f3eefb;
+    --violet-border:#c9b0e8;
+
+    --wine:        #722f37;
+    --wine-bg:     #f8eaeb;
+    --wine-border: #d4a8ac;
+
+    --deferred-bg:     #f5f4f2;
+    --deferred-border: #d8d2c8;
+    --deferred-text:   #9a9288;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    padding: 56px 40px 100px;
+    line-height: 1.6;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    max-width: 1080px;
+    margin: 0 auto 52px;
+  }
+
+  .header-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+
+  .final-badge {
+    background: var(--ink);
+    color: #f4f1ec;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    padding: 5px 12px;
+    border-radius: 3px;
+    text-transform: uppercase;
+  }
+
+  .eyebrow-line {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--faint);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  .header h1 {
+    font-family: 'Fraunces', serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.8px;
+    line-height: 1.15;
+    margin-bottom: 10px;
+  }
+
+  .header h1 em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--muted);
+  }
+
+  .header-sub {
+    font-size: 15px;
+    color: var(--muted);
+    font-weight: 300;
+    max-width: 640px;
+    line-height: 1.7;
+  }
+
+  .header-divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+  }
+
+  /* ── SCOPE SUMMARY ── */
+  .scope-bar {
+    max-width: 1080px;
+    margin: 0 auto 40px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .scope-item {
+    background: var(--surface);
+    padding: 20px 22px;
+    text-align: center;
+  }
+
+  .scope-num {
+    font-family: 'Fraunces', serif;
+    font-size: 34px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1;
+    margin-bottom: 5px;
+  }
+
+  .scope-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--faint);
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+  }
+
+  /* ── ACTORS ── */
+  .section-wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--faint);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .actors-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 36px;
+    flex-wrap: wrap;
+  }
+
+  .actor {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+  }
+
+  .actor-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .dot-sadmin { background: var(--wine); }
+  .dot-admin  { background: var(--violet); }
+  .dot-resp   { background: var(--green); }
+  .dot-vet    { background: var(--clay); }
+  .dot-sys    { background: var(--slate); }
+
+  .actor-name { font-size: 13px; font-weight: 500; color: var(--ink); }
+  .actor-desc { font-size: 11.5px; color: var(--muted); margin-top: 2px; font-weight: 300; }
+
+  /* ── MARKET CONTEXT BANNER ── */
+  .market-banner {
+    max-width: 1080px;
+    margin: 0 auto 36px;
+    padding: 20px 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+  }
+
+  .market-banner-title {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: var(--faint);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  .market-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+
+  .market-stat {
+    border-left: 2px solid var(--border);
+    padding-left: 14px;
+  }
+
+  .market-stat-val {
+    font-family: 'Fraunces', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.1;
+    margin-bottom: 3px;
+  }
+
+  .market-stat-label {
+    font-size: 11.5px;
+    color: var(--muted);
+    font-weight: 300;
+    line-height: 1.4;
+  }
+
+  /* ── PHASE TIMELINE ── */
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 40px;
+  }
+
+  .phase {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    overflow: hidden;
+  }
+
+  .phase-header {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border-soft);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .phase-1 .phase-header { background: var(--green-bg);  border-bottom-color: var(--green-border); }
+  .phase-2 .phase-header { background: var(--amber-bg);  border-bottom-color: var(--amber-border); }
+  .phase-3 .phase-header { background: var(--slate-bg);  border-bottom-color: var(--slate-border); }
+
+  .phase-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--faint);
+  }
+
+  .phase-title {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .phase-duration {
+    margin-left: auto;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--faint);
+    white-space: nowrap;
+  }
+
+  .phase-body { padding: 12px 16px; }
+
+  .phase-items { list-style: none; }
+
+  .phase-items li {
+    font-size: 12px;
+    color: var(--muted);
+    padding: 3px 0;
+    padding-left: 14px;
+    position: relative;
+  }
+
+  .phase-items li::before {
+    content: '\2192';
+    position: absolute;
+    left: 0;
+    color: var(--faint);
+    font-size: 11px;
+  }
+
+  /* ── MODULES GRID ── */
+  .boundary {
+    max-width: 1080px;
+    margin: 0 auto;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    background: var(--surface);
+    position: relative;
+    margin-bottom: 36px;
+  }
+
+  .boundary-label {
+    position: absolute;
+    top: -11px;
+    left: 24px;
+    background: var(--surface);
+    padding: 0 10px;
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    color: var(--faint);
+    letter-spacing: 1px;
+  }
+
+  .modules-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .module {
+    border: 1px solid var(--border-soft);
+    border-radius: 9px;
+    overflow: hidden;
+    background: var(--card);
+    animation: fadeUp 0.4s ease both;
+  }
+
+  .module:nth-child(1) { animation-delay: 0.05s; }
+  .module:nth-child(2) { animation-delay: 0.10s; }
+  .module:nth-child(3) { animation-delay: 0.15s; }
+  .module:nth-child(4) { animation-delay: 0.20s; }
+  .module:nth-child(5) { animation-delay: 0.25s; }
+
+  .module.full-width { grid-column: 1 / -1; }
+
+  .module.full-width .use-cases {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .module.full-width .uc { margin-bottom: 0; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .module.m-green  { border-color: var(--green-border); }
+  .module.m-amber  { border-color: var(--amber-border); }
+  .module.m-clay   { border-color: var(--clay-border); }
+  .module.m-slate  { border-color: var(--slate-border); }
+  .module.m-violet { border-color: var(--violet-border); }
+
+  .module-header {
+    padding: 14px 18px 13px;
+    border-bottom: 1px solid var(--border-soft);
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .m-green  .module-header { background: var(--green-bg);  border-bottom-color: var(--green-border); }
+  .m-amber  .module-header { background: var(--amber-bg);  border-bottom-color: var(--amber-border); }
+  .m-clay   .module-header { background: var(--clay-bg);   border-bottom-color: var(--clay-border); }
+  .m-slate  .module-header { background: var(--slate-bg);  border-bottom-color: var(--slate-border); }
+  .m-violet .module-header { background: var(--violet-bg); border-bottom-color: var(--violet-border); }
+
+  .module-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--faint);
+    padding-top: 3px;
+    flex-shrink: 0;
+  }
+
+  .module-title {
+    font-family: 'Fraunces', serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.25;
+  }
+
+  .module-sub {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    color: var(--faint);
+    margin-top: 3px;
+    letter-spacing: 0.5px;
+  }
+
+  .use-cases { padding: 10px; }
+
+  .uc {
+    padding: 11px 13px 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 4px;
+    border-left: 2px solid transparent;
+    transition: background 0.15s, border-color 0.15s;
+    cursor: default;
+  }
+
+  .uc:last-child { margin-bottom: 0; }
+  .uc:hover { background: var(--hover); border-left-color: var(--border); }
+
+  .uc.core                { background: var(--green-bg);  border-left-color: var(--green-border); }
+  .m-amber  .uc.core      { background: var(--amber-bg);  border-left-color: var(--amber-border); }
+  .m-clay   .uc.core      { background: var(--clay-bg);   border-left-color: var(--clay-border); }
+  .m-slate  .uc.core      { background: var(--slate-bg);  border-left-color: var(--slate-border); }
+  .m-violet .uc.core      { background: var(--violet-bg); border-left-color: var(--violet-border); }
+
+  .uc-name {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.3;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+
+  .core-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--green);
+    flex-shrink: 0;
+  }
+
+  .m-amber  .core-dot { background: var(--amber); }
+  .m-clay   .core-dot { background: var(--clay); }
+  .m-slate  .core-dot { background: var(--slate); }
+  .m-violet .core-dot { background: var(--violet); }
+
+  .uc-desc {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+    line-height: 1.55;
+    font-weight: 300;
+  }
+
+  .uc-footer {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* badges */
+  .badge {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    padding: 2px 8px;
+    border-radius: 3px;
+    border: 1px solid;
+    line-height: 1.6;
+    white-space: nowrap;
+  }
+
+  .b-sadmin { color: var(--wine);   border-color: var(--wine-border);   background: var(--wine-bg); }
+  .b-admin  { color: var(--violet); border-color: var(--violet-border); background: var(--violet-bg); }
+  .b-resp   { color: var(--green);  border-color: var(--green-border);  background: var(--green-bg); }
+  .b-vet   { color: var(--clay);   border-color: var(--clay-border);   background: var(--clay-bg); }
+  .b-sys   { color: var(--slate);  border-color: var(--slate-border);  background: var(--slate-bg); }
+  .b-auto  { color: var(--amber);  border-color: var(--amber-border);  background: var(--amber-bg); }
+
+  .rel-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    color: var(--faint);
+    font-style: italic;
+    margin-left: 4px;
+  }
+
+  /* ── DEFERRED / V2 ── */
+  .deferred-section {
+    max-width: 1080px;
+    margin: 0 auto 48px;
+  }
+
+  .deferred-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .deferred-card {
+    border: 1px dashed var(--deferred-border);
+    border-radius: 8px;
+    padding: 16px 18px;
+    background: var(--deferred-bg);
+    opacity: 0.8;
+  }
+
+  .deferred-title {
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--deferred-text);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .deferred-title::before {
+    content: '\2014';
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+  }
+
+  .deferred-desc {
+    font-size: 11.5px;
+    color: #b5ada4;
+    font-weight: 300;
+    line-height: 1.5;
+  }
+
+  .v2-label {
+    display: inline-block;
+    border: 1px solid var(--deferred-border);
+    color: var(--deferred-text);
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 0.8px;
+    margin-left: auto;
+  }
+
+  /* ── RELATIONS TABLE ── */
+  .relations-section {
+    max-width: 1080px;
+    margin: 0 auto 0;
+  }
+
+  .relations-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    overflow: hidden;
+  }
+
+  .relations-table thead tr {
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .relations-table th {
+    padding: 10px 16px;
+    text-align: left;
+    font-family: 'DM Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 1.2px;
+    color: var(--faint);
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  .relations-table td {
+    padding: 11px 16px;
+    border-bottom: 1px solid var(--border-soft);
+    color: var(--muted);
+    vertical-align: middle;
+    line-height: 1.5;
+  }
+
+  .relations-table tr:last-child td { border-bottom: none; }
+
+  .relations-table td:first-child {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--faint);
+    width: 120px;
+    white-space: nowrap;
+  }
+
+  .relations-table td strong { color: var(--ink); font-weight: 500; }
+
+  /* ── FOOTER NOTE ── */
+  .footer-note {
+    max-width: 1080px;
+    margin: 40px auto 0;
+    padding: 20px 24px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .footer-icon {
+    font-size: 18px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .footer-note p {
+    font-size: 13px;
+    color: var(--muted);
+    font-weight: 300;
+    line-height: 1.65;
+  }
+
+  .footer-note strong { color: var(--ink); font-weight: 500; }
+
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <div class="header-eyebrow">
+    <span class="final-badge">FINAL &middot; V 2.0</span>
+    <span class="eyebrow-line">Use Cases &middot; Gestion Troupeau Bovin &middot; Maroc</span>
+  </div>
+  <h1>Sp&eacute;cification compl&egrave;te, <em>pr&ecirc;te &agrave; impl&eacute;menter.</em></h1>
+  <p class="header-sub">5 modules. 24 cas d&apos;utilisation. 4 acteurs. Une couverture totale du cahier des charges &mdash; des fondations animaux jusqu&apos;&agrave; l&apos;administration syst&egrave;me &mdash; calibr&eacute;e pour la r&eacute;alit&eacute; des &eacute;levages bovins marocains.</p>
+  <hr class="header-divider">
+</div>
+
+<!-- Scope summary -->
+<div class="section-wrap">
+  <div class="scope-bar">
+    <div class="scope-item">
+      <div class="scope-num">5</div>
+      <div class="scope-label">Modules</div>
+    </div>
+    <div class="scope-item">
+      <div class="scope-num">25</div>
+      <div class="scope-label">Use Cases</div>
+    </div>
+    <div class="scope-item">
+      <div class="scope-num">5</div>
+      <div class="scope-label">Acteurs</div>
+    </div>
+    <div class="scope-item">
+      <div class="scope-num">10</div>
+      <div class="scope-label">Alertes auto</div>
+    </div>
+    <div class="scope-item">
+      <div class="scope-num">4</div>
+      <div class="scope-label">R&ocirc;les</div>
+    </div>
+  </div>
+</div>
+
+<!-- Actors -->
+<div class="section-wrap" style="margin-top: 36px;">
+  <div class="section-label">Acteurs</div>
+  <div class="actors-row">
+    <div class="actor">
+      <div class="actor-dot dot-sadmin"></div>
+      <div>
+        <div class="actor-name">Super Admin</div>
+        <div class="actor-desc">Journal d&apos;activit&eacute;, audit complet, acc&egrave;s tous modules</div>
+      </div>
+    </div>
+    <div class="actor">
+      <div class="actor-dot dot-admin"></div>
+      <div>
+        <div class="actor-name">Administrateur</div>
+        <div class="actor-desc">Param&eacute;trage, races, utilisateurs, seuils syst&egrave;me</div>
+      </div>
+    </div>
+    <div class="actor">
+      <div class="actor-dot dot-resp"></div>
+      <div>
+        <div class="actor-name">Responsable ferme</div>
+        <div class="actor-desc">Suivi quotidien &mdash; animaux, stock, pes&eacute;es, rations</div>
+      </div>
+    </div>
+    <div class="actor">
+      <div class="actor-dot dot-vet"></div>
+      <div>
+        <div class="actor-name">V&eacute;t&eacute;rinaire</div>
+        <div class="actor-desc">Traitements, sant&eacute;, d&eacute;lais de retrait</div>
+      </div>
+    </div>
+    <div class="actor">
+      <div class="actor-dot dot-sys"></div>
+      <div>
+        <div class="actor-name">Syst&egrave;me (auto)</div>
+        <div class="actor-desc">GMQ, IC, alertes, d&eacute;ductions stock, transitions de phase</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Market context -->
+<div class="section-wrap">
+  <div class="market-banner">
+    <div class="market-banner-title">Contexte terrain &middot; Maroc &mdash; Insights ayant orient&eacute; les cas d&apos;utilisation finaux</div>
+    <div class="market-stats">
+      <div class="market-stat">
+        <div class="market-stat-val">~7,4 M</div>
+        <div class="market-stat-label">t&ecirc;tes bovines au Maroc (FAO 2023) &mdash; 90&nbsp;% dans de petites et moyennes exploitations</div>
+      </div>
+      <div class="market-stat">
+        <div class="market-stat-val">&lt; 10 %</div>
+        <div class="market-stat-label">adoption d&apos;outils digitaux dans les exploitations rurales marocaines &mdash; march&eacute; non-servi</div>
+      </div>
+      <div class="market-stat">
+        <div class="market-stat-val">FR / AR</div>
+        <div class="market-stat-label">bilinguisme requis &mdash; l&apos;interface doit parler la langue des &eacute;leveurs sur le terrain</div>
+      </div>
+      <div class="market-stat">
+        <div class="market-stat-val">Mobile</div>
+        <div class="market-stat-label">premier point d&apos;acc&egrave;s en zone rurale &mdash; UX con&ccedil;u pour smartphone avant PC</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Build phases -->
+<div class="section-wrap" style="margin-bottom: 36px; margin-top: 0;">
+  <div class="section-label" style="margin-bottom: 12px;">Plan de construction &middot; 3 phases</div>
+  <div class="timeline">
+    <div class="phase phase-1">
+      <div class="phase-header">
+        <div class="phase-num">Phase 01</div>
+        <div class="phase-title">Fondations</div>
+        <div class="phase-duration">Mois 1</div>
+      </div>
+      <div class="phase-body">
+        <ul class="phase-items">
+          <li>Registre des animaux + lots</li>
+          <li>Phases de croissance (veau / jeune / adulte)</li>
+          <li>Enregistrement des pes&eacute;es</li>
+          <li>Gestion des parcelles</li>
+          <li>Auth &amp; r&ocirc;les (4 r&ocirc;les)</li>
+          <li>Stock de base (aliments)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="phase phase-2">
+      <div class="phase-header">
+        <div class="phase-num">Phase 02</div>
+        <div class="phase-title">Calculs &amp; Co&ucirc;ts</div>
+        <div class="phase-duration">Mois 2</div>
+      </div>
+      <div class="phase-body">
+        <ul class="phase-items">
+          <li>GMQ + IC automatiques</li>
+          <li>Rations &amp; co&ucirc;t / t&ecirc;te / jour</li>
+          <li>Fiche de rentabilit&eacute; animal</li>
+          <li>Traitements v&eacute;t&eacute;rinaires</li>
+          <li>D&eacute;lais de retrait m&eacute;dicament</li>
+          <li>Export Excel / CSV</li>
+        </ul>
+      </div>
+    </div>
+    <div class="phase phase-3">
+      <div class="phase-header">
+        <div class="phase-num">Phase 03</div>
+        <div class="phase-title">Alertes, Dashboard &amp; Admin</div>
+        <div class="phase-duration">Mois 3</div>
+      </div>
+      <div class="phase-body">
+        <ul class="phase-items">
+          <li>Alertes automatiques (&times;10)</li>
+          <li>Tableau de bord KPI ferme</li>
+          <li>D&eacute;tection retard de croissance</li>
+          <li>Liste animaux pr&ecirc;ts &agrave; vendre</li>
+          <li>Module Administration</li>
+          <li>Tests terrain + corrections</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- System boundary -->
+<div class="section-wrap">
+  <div class="section-label" style="margin-bottom: 14px;">Use Cases &mdash; Version Finale</div>
+</div>
+
+<div class="boundary">
+  <div class="boundary-label">system boundary &mdash; Application Web Gestion Troupeau Bovin &middot; Version Finale</div>
+  <div class="modules-grid">
+
+    <!-- MODULE 01 -->
+    <div class="module m-green">
+      <div class="module-header">
+        <div class="module-num">01</div>
+        <div>
+          <div class="module-title">Animaux &amp; Parcelles</div>
+          <div class="module-sub">registre &middot; pes&eacute;es &middot; phases &middot; mouvements</div>
+        </div>
+      </div>
+      <div class="use-cases">
+        <div class="uc core">
+          <div class="uc-name"><span class="core-dot"></span>Enregistrer un animal</div>
+          <div class="uc-desc">Cr&eacute;er la fiche : identifiant (NNI ou interne), race, sexe, parent&eacute; (p&egrave;re / m&egrave;re), origine (n&eacute; &agrave; la ferme / import&eacute;), poids &agrave; l&apos;entr&eacute;e, date. Poids cible d&apos;abattage configur&eacute; par race.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span></div>
+        </div>
+        <div class="uc core">
+          <div class="uc-name"><span class="core-dot"></span>Enregistrer une pes&eacute;e</div>
+          <div class="uc-desc">Saisir le poids vif et la date. Le syst&egrave;me calcule automatiquement le GMQ depuis la pes&eacute;e pr&eacute;c&eacute;dente et met &agrave; jour la projection d&apos;abattage.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span><span class="badge b-vet">V&eacute;t&eacute;rinaire</span><span class="rel-tag">&laquo;include&raquo; calculer GMQ</span></div>
+        </div>
+        <div class="uc core">
+          <div class="uc-name"><span class="core-dot"></span>G&eacute;rer les phases de croissance</div>
+          <div class="uc-desc">Suivre la progression veau &rarr; jeune &rarr; adulte. Transition d&eacute;clench&eacute;e manuellement ou automatiquement selon l&apos;&acirc;ge et le poids. Chaque phase lie une ration sp&eacute;cifique.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span><span class="badge b-sys">Syst&egrave;me</span><span class="rel-tag">&laquo;extend&raquo; notification transition</span></div>
+        </div>
+        <div class="uc">
+          <div class="uc-name">Cr&eacute;er un lot (batch)</div>
+          <div class="uc-desc">Regrouper des animaux de m&ecirc;me origine ou phase pour un suivi collectif : GMQ moyen, co&ucirc;t total, alertes de groupe.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span></div>
+        </div>
+        <div class="uc">
+          <div class="uc-name">Affecter &agrave; une parcelle / transf&eacute;rer</div>
+          <div class="uc-desc">Placer un animal dans un paddock ou le d&eacute;placer. Capacit&eacute; maximale v&eacute;rifi&eacute;e. Mouvement horodat&eacute; et trac&eacute; automatiquement.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span><span class="rel-tag">&laquo;include&raquo; v&eacute;rifier capacit&eacute;</span></div>
+        </div>
+        <div class="uc">
+          <div class="uc-name">Enregistrer une sortie ou mortalit&eacute;</div>
+          <div class="uc-desc">Cl&ocirc;turer la fiche : motif (vente, abattage, mort), date, poids de sortie. Ferme la fiche et alimente les statistiques de l&apos;&eacute;levage.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span><span class="badge b-vet">V&eacute;t&eacute;rinaire</span></div>
+        </div>
+        <div class="uc">
+          <div class="uc-name">Rechercher / consulter un animal</div>
+          <div class="uc-desc">Filtrer par race, phase, parcelle, lot, &eacute;tat de sant&eacute;. Acc&eacute;der &agrave; la fiche compl&egrave;te avec GMQ actuel, IC, co&ucirc;t cumul&eacute; et projection d&apos;abattage.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span><span class="badge b-vet">V&eacute;t&eacute;rinaire</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 02 -->
+    <div class="module m-amber">
+      <div class="module-header">
+        <div class="module-num">02</div>
+        <div>
+          <div class="module-title">Stock &amp; Rations</div>
+          <div class="module-sub">aliments &middot; m&eacute;dicaments &middot; co&ucirc;t/t&ecirc;te &middot; alertes stock</div>
+        </div>
+      </div>
+      <div class="use-cases">
+        <div class="uc core">
+          <div class="uc-name"><span class="core-dot"></span>G&eacute;rer le stock (aliments + m&eacute;dicaments)</div>
+          <div class="uc-desc">Ajouter un article avec quantit&eacute;, unit&eacute;, prix d&apos;achat et date de p&eacute;remption. Mise &agrave; jour apr&egrave;s consommation ou r&eacute;approvisionnement. Historique des mouvements conserv&eacute;.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span><span class="rel-tag">&laquo;extend&raquo; alerte stock faible</span></div>
+        </div>
+        <div class="uc core">
+          <div class="uc-name"><span class="core-dot"></span>Cr&eacute;er et associer une ration</div>
+          <div class="uc-desc">D&eacute;finir la composition d&apos;une ration par phase de croissance (ingr&eacute;dients + quantit&eacute;s / jour / t&ecirc;te). Calcul automatique du co&ucirc;t par t&ecirc;te. Association &agrave; une parcelle ou un lot.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span><span class="rel-tag">&laquo;include&raquo; calculer co&ucirc;t ration</span></div>
+        </div>
+        <div class="uc">
+          <div class="uc-name">Tableau de bord des stocks</div>
+          <div class="uc-desc">Vue synth&eacute;tique des niveaux actuels, articles sous le seuil d&apos;alerte et produits proches de la p&eacute;remption.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span></div>
+        </div>
+        <div class="uc">
+          <div class="uc-name">Suivre la consommation alimentaire</div>
+          <div class="uc-desc">Historique des quantit&eacute;s et co&ucirc;ts consomm&eacute;s par parcelle sur une p&eacute;riode. Aide &agrave; anticiper les achats et calculer le co&ucirc;t total d&apos;une ration sur la dur&eacute;e d&apos;une phase.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 03 -->
+    <div class="module m-clay">
+      <div class="module-header">
+        <div class="module-num">03</div>
+        <div>
+          <div class="module-title">Sant&eacute; &amp; Traitements</div>
+          <div class="module-sub">actes m&eacute;dicaux &middot; d&eacute;lai retrait &middot; historique</div>
+        </div>
+      </div>
+      <div class="use-cases">
+        <div class="uc core">
+          <div class="uc-name"><span class="core-dot"></span>Enregistrer un traitement</div>
+          <div class="uc-desc">Saisir le m&eacute;dicament, dosage, voie d&apos;administration et date. Le stock est d&eacute;duit automatiquement et le d&eacute;lai de retrait est calcul&eacute; et affich&eacute; clairement sur la fiche.</div>
+          <div class="uc-footer"><span class="badge b-vet">V&eacute;t&eacute;rinaire</span><span class="badge b-resp">Responsable</span><span class="rel-tag">&laquo;include&raquo; calculer d&eacute;lai retrait</span></div>
+        </div>
+        <div class="uc">
+          <div class="uc-name">Mettre &agrave; jour l&apos;&eacute;tat de sant&eacute;</div>
+          <div class="uc-desc">Statut visible sur la fiche : Sain / Malade / En traitement / En observation. Bloque la planification de sortie si d&eacute;lai de retrait non &eacute;coul&eacute;.</div>
+          <div class="uc-footer"><span class="badge b-vet">V&eacute;t&eacute;rinaire</span></div>
+        </div>
+        <div class="uc">
+          <div class="uc-name">Planifier un traitement futur</div>
+          <div class="uc-desc">Programmer un vaccin ou d&eacute;parasitage. Rappel automatique &agrave; J-3 et J-1 pour le v&eacute;t&eacute;rinaire et le responsable.</div>
+          <div class="uc-footer"><span class="badge b-vet">V&eacute;t&eacute;rinaire</span><span class="rel-tag">&laquo;extend&raquo; alerte traitement &agrave; venir</span></div>
+        </div>
+        <div class="uc">
+          <div class="uc-name">Consulter l&apos;historique m&eacute;dical</div>
+          <div class="uc-desc">Journal complet et non modifiable de tous les actes m&eacute;dicaux par animal. D&eacute;lais de retrait en cours affich&eacute;s clairement en haut de fiche.</div>
+          <div class="uc-footer"><span class="badge b-vet">V&eacute;t&eacute;rinaire</span><span class="badge b-resp">Responsable</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 04 -->
+    <div class="module m-slate">
+      <div class="module-header">
+        <div class="module-num">04</div>
+        <div>
+          <div class="module-title">Performance &amp; Tableau de Bord</div>
+          <div class="module-sub">GMQ &middot; IC &middot; rentabilit&eacute; &middot; alertes &middot; KPI ferme &middot; export</div>
+        </div>
+      </div>
+      <div class="use-cases">
+        <div class="uc core">
+          <div class="uc-name"><span class="core-dot"></span>Calculer GMQ &amp; IC automatiquement</div>
+          <div class="uc-desc">A chaque pes&eacute;e : calcul du Gain Moyen Quotidien et de l&apos;Indice de Consommation. Comparaison automatique avec le seuil de la race pour d&eacute;tecter les retards de croissance.</div>
+          <div class="uc-footer"><span class="badge b-sys">Syst&egrave;me</span></div>
+        </div>
+        <div class="uc core">
+          <div class="uc-name"><span class="core-dot"></span>Fiche de rentabilit&eacute; par animal</div>
+          <div class="uc-desc">Vue synth&eacute;tique : co&ucirc;t alimentation cumul&eacute; + co&ucirc;t v&eacute;t&eacute;rinaire + co&ucirc;t d&apos;achat = co&ucirc;t total, co&ucirc;t/kg gagn&eacute;, marge estim&eacute;e si vendu aujourd&apos;hui.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span></div>
+        </div>
+        <div class="uc core">
+          <div class="uc-name"><span class="core-dot"></span>Tableau de bord KPI ferme</div>
+          <div class="uc-desc">Vue d&apos;ensemble en temps r&eacute;el : GMQ moyen du troupeau, IC moyen, co&ucirc;t/kg moyen, alertes actives, animaux proches du poids cible, r&eacute;partition origine (ferme vs import&eacute;).</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span></div>
+        </div>
+        <div class="uc">
+          <div class="uc-name">Liste animaux pr&ecirc;ts &agrave; vendre</div>
+          <div class="uc-desc">Vue filtr&eacute;e des animaux ayant atteint ou d&eacute;pass&eacute; leur poids cible avec d&eacute;lai de retrait &eacute;coul&eacute;. Class&eacute;s par co&ucirc;t/jour d&eacute;croissant pour prioriser les sorties.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span><span class="badge b-sys">Syst&egrave;me</span></div>
+        </div>
+        <div class="uc">
+          <div class="uc-name">Alertes automatiques (&times;10)</div>
+          <div class="uc-desc">Stock faible &middot; Produit proche p&eacute;remption &middot; Traitement &agrave; venir (J-3, J-1) &middot; Retard de croissance &middot; Animal pr&ecirc;t &agrave; abattre &middot; D&eacute;lai retrait non &eacute;coul&eacute; &middot; Capacit&eacute; parcelle d&eacute;pass&eacute;e &middot; Transition de phase &middot; Stock m&eacute;dicament &eacute;puis&eacute; &middot; Mortalit&eacute; anormale dans un lot.</div>
+          <div class="uc-footer"><span class="badge b-sys">Syst&egrave;me</span><span class="badge b-resp">Responsable</span><span class="badge b-vet">V&eacute;t&eacute;rinaire</span></div>
+        </div>
+        <div class="uc">
+          <div class="uc-name">Exporter les donn&eacute;es</div>
+          <div class="uc-desc">Export du registre des animaux, historique des pes&eacute;es, traitements et co&ucirc;ts en Excel ou CSV. P&eacute;rim&egrave;tre configurable : par lot, parcelle ou p&eacute;riode. Requis pour audit et comptabilit&eacute;.</div>
+          <div class="uc-footer"><span class="badge b-resp">Responsable</span><span class="badge b-admin">Admin</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 05 — full width -->
+    <div class="module m-violet full-width">
+      <div class="module-header">
+        <div class="module-num">05</div>
+        <div>
+          <div class="module-title">Administration &amp; Param&eacute;trage</div>
+          <div class="module-sub">utilisateurs &middot; races &middot; seuils &middot; configuration syst&egrave;me</div>
+        </div>
+      </div>
+      <div class="use-cases">
+        <div class="uc core">
+          <div class="uc-name"><span class="core-dot"></span>G&eacute;rer les utilisateurs et r&ocirc;les</div>
+          <div class="uc-desc">Cr&eacute;er, modifier et d&eacute;sactiver les comptes utilisateurs. Attribuer les r&ocirc;les (Admin / Responsable / V&eacute;t&eacute;rinaire) et configurer les permissions par module. R&eacute;initialisation des mots de passe.</div>
+          <div class="uc-footer"><span class="badge b-admin">Admin</span></div>
+        </div>
+        <div class="uc core">
+          <div class="uc-name"><span class="core-dot"></span>Configurer les races et seuils</div>
+          <div class="uc-desc">D&eacute;finir et modifier les races bovines (nom, GMQ cible, IC cible, poids d&apos;abattage cible par phase). Ces param&egrave;tres servent de r&eacute;f&eacute;rence &agrave; tous les calculs automatiques et alertes de croissance.</div>
+          <div class="uc-footer"><span class="badge b-admin">Admin</span><span class="rel-tag">&laquo;include&raquo; d&eacute;finir seuils GMQ / IC</span></div>
+        </div>
+        <div class="uc">
+          <div class="uc-name">Param&eacute;trer les alertes et notifications</div>
+          <div class="uc-desc">Configurer les seuils d&apos;alerte (niveau de stock minimal, d&eacute;lai rappel traitement, seuil retard croissance). Choisir les canaux de notification : in-app, email.</div>
+          <div class="uc-footer"><span class="badge b-admin">Admin</span></div>
+        </div>
+        <div class="uc core">
+          <div class="uc-name"><span class="core-dot"></span>Consulter le journal d&apos;activit&eacute;</div>
+          <div class="uc-desc">Historique complet de toutes les actions effectu&eacute;es dans l&apos;application &mdash; qui, quand, quel module, quelle entit&eacute; affect&eacute;e, valeurs avant / apr&egrave;s modification. Filtrable par utilisateur, r&ocirc;le, module, type d&apos;action et plage de dates. Export CSV disponible.</div>
+          <div class="uc-footer"><span class="badge b-sadmin">Super Admin</span><span class="rel-tag">&laquo;include&raquo; filtrer &amp; exporter logs</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Relations UML -->
+<div class="section-wrap" style="margin-bottom: 36px;">
+  <div class="section-label" style="margin-bottom: 12px;">Relations UML &middot; Version Finale</div>
+  <table class="relations-table">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>De</th>
+        <th>Vers</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>&laquo;include&raquo;</td>
+        <td>Enregistrer une pes&eacute;e</td>
+        <td><strong>Calculer GMQ + IC</strong></td>
+        <td>Toujours obligatoire &agrave; chaque pes&eacute;e</td>
+      </tr>
+      <tr>
+        <td>&laquo;include&raquo;</td>
+        <td>Affecter &agrave; une parcelle</td>
+        <td><strong>V&eacute;rifier capacit&eacute; maximale</strong></td>
+        <td>Toujours obligatoire avant affectation</td>
+      </tr>
+      <tr>
+        <td>&laquo;include&raquo;</td>
+        <td>Enregistrer un traitement</td>
+        <td><strong>Calculer d&eacute;lai de retrait</strong></td>
+        <td>Toujours obligatoire &mdash; d&eacute;lai selon m&eacute;dicament</td>
+      </tr>
+      <tr>
+        <td>&laquo;include&raquo;</td>
+        <td>Enregistrer un traitement</td>
+        <td><strong>D&eacute;duire stock m&eacute;dicament</strong></td>
+        <td>Toujours obligatoire &agrave; chaque acte m&eacute;dical</td>
+      </tr>
+      <tr>
+        <td>&laquo;include&raquo;</td>
+        <td>Cr&eacute;er une ration</td>
+        <td><strong>Calculer co&ucirc;t par t&ecirc;te / jour</strong></td>
+        <td>Calcul automatique selon prix d&apos;achat en stock</td>
+      </tr>
+      <tr>
+        <td>&laquo;include&raquo;</td>
+        <td>Configurer les races</td>
+        <td><strong>D&eacute;finir seuils GMQ / IC</strong></td>
+        <td>Param&egrave;tres de r&eacute;f&eacute;rence pour tous les calculs</td>
+      </tr>
+      <tr>
+        <td>&laquo;extend&raquo;</td>
+        <td>Mettre &agrave; jour le stock</td>
+        <td><strong>Alerter stock faible</strong></td>
+        <td>Si quantit&eacute; inf&eacute;rieure au seuil configur&eacute;</td>
+      </tr>
+      <tr>
+        <td>&laquo;extend&raquo;</td>
+        <td>Calculer le GMQ</td>
+        <td><strong>Alerter retard de croissance</strong></td>
+        <td>Si GMQ inf&eacute;rieur au seuil race sur N jours</td>
+      </tr>
+      <tr>
+        <td>&laquo;extend&raquo;</td>
+        <td>Suivre le poids cible</td>
+        <td><strong>Alerter animal pr&ecirc;t &agrave; vendre</strong></td>
+        <td>Si poids actuel &ge; poids cible ET d&eacute;lai retrait &eacute;coul&eacute;</td>
+      </tr>
+      <tr>
+        <td>&laquo;extend&raquo;</td>
+        <td>Planifier un traitement futur</td>
+        <td><strong>Alerter traitement &agrave; venir</strong></td>
+        <td>Rappel automatique &agrave; J-3 et J-1</td>
+      </tr>
+      <tr>
+        <td>&laquo;extend&raquo;</td>
+        <td>G&eacute;rer les phases de croissance</td>
+        <td><strong>Notifier transition de phase</strong></td>
+        <td>Si &acirc;ge ou poids atteint le seuil de la phase suivante</td>
+      </tr>
+      <tr>
+        <td>&laquo;extend&raquo;</td>
+        <td>Tableau de bord KPI</td>
+        <td><strong>Exporter les donn&eacute;es</strong></td>
+        <td>A la demande &mdash; p&eacute;rim&egrave;tre et format configurables</td>
+      </tr>
+      <tr>
+        <td>&laquo;include&raquo;</td>
+        <td>Consulter le journal d&apos;activit&eacute;</td>
+        <td><strong>Filtrer &amp; exporter les logs</strong></td>
+        <td>Filtres par utilisateur, module, action, dates &mdash; export CSV</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Deferred to V2 -->
+<div class="deferred-section">
+  <div class="section-label" style="margin-bottom: 12px;">Hors scope V1 &mdash; Pr&eacute;vu V2</div>
+  <div class="deferred-grid">
+    <div class="deferred-card">
+      <div class="deferred-title">Planification abattage avanc&eacute;e <span class="v2-label">V2</span></div>
+      <div class="deferred-desc">Calendrier 30/60/90 jours, fiche tra&ccedil;abilit&eacute; PDF pour abattoir, estimation rendement carcasse.</div>
+    </div>
+    <div class="deferred-card">
+      <div class="deferred-title">Module Finance complet <span class="v2-label">V2</span></div>
+      <div class="deferred-desc">Bilan de lot &agrave; la cl&ocirc;ture, rapport de rentabilit&eacute; exportable par campagne, classement animaux par co&ucirc;t/kg.</div>
+    </div>
+    <div class="deferred-card">
+      <div class="deferred-title">Analytique avanc&eacute;e &amp; courbes <span class="v2-label">V2</span></div>
+      <div class="deferred-desc">Courbes de croissance avec projection, comparaison rations par IC, analyse densit&eacute; / GMQ par parcelle.</div>
+    </div>
+    <div class="deferred-card">
+      <div class="deferred-title">Pathologies r&eacute;currentes <span class="v2-label">V2</span></div>
+      <div class="deferred-desc">Statistiques sur les maladies les plus fr&eacute;quentes par race, saison ou parcelle. Pr&eacute;vention &eacute;pid&eacute;mies.</div>
+    </div>
+    <div class="deferred-card">
+      <div class="deferred-title">Filiation &amp; g&eacute;n&eacute;tique <span class="v2-label">V2</span></div>
+      <div class="deferred-desc">Arbre g&eacute;n&eacute;alogique, analyse de performance des lign&eacute;es p&egrave;re / m&egrave;re. Donn&eacute;es captur&eacute;es en V1, exploitation en V2.</div>
+    </div>
+    <div class="deferred-card">
+      <div class="deferred-title">QR Code &amp; IoT <span class="v2-label">V2</span></div>
+      <div class="deferred-desc">Identification par code-barres ou QR code par bovin. Int&eacute;gration capteurs IoT pour mesures automatis&eacute;es.</div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer note -->
+<div class="footer-note">
+  <div class="footer-icon">&#128203;</div>
+  <p>
+    <strong>Version Finale :</strong> cette sp&eacute;cification couvre l&apos;int&eacute;gralit&eacute; du cahier des charges &mdash; animaux, stock, sant&eacute;, performance et administration. Les 24 cas d&apos;utilisation r&eacute;pondent aux 3 questions cl&eacute;s de l&apos;&eacute;leveur marocain : <em>mes animaux grandissent-ils bien&nbsp;? Combien me co&ucirc;tent-ils&nbsp;? Lequel vendre en premier&nbsp;?</em> &mdash; tout en posant les fondations d&apos;un syst&egrave;me auditable, exportable et extensible vers la V2.
+  </p>
+</div>
+
+</body>
+</html>
