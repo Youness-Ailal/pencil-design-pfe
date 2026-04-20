@@ -1,5 +1,5 @@
 {
-  "version": "2.10",
+  "version": "2.11",
   "children": [
     {
       "type": "frame",
@@ -23266,6 +23266,7 @@
                       "width": "fill_container",
                       "height": 44,
                       "fill": "$--bg-secondary",
+                      "gap": 16,
                       "padding": [
                         0,
                         20
@@ -23277,7 +23278,7 @@
                           "id": "YkddS",
                           "fill": "$--text-muted",
                           "textGrowth": "fixed-width",
-                          "width": 210,
+                          "width": "fill_container",
                           "content": "NOM PARCELLE",
                           "fontFamily": "Inter",
                           "fontSize": 11,
@@ -23288,7 +23289,7 @@
                           "id": "Imq9u",
                           "fill": "$--text-muted",
                           "textGrowth": "fixed-width",
-                          "width": 140,
+                          "width": "fill_container",
                           "content": "CAPACITÉ MAX",
                           "fontFamily": "Inter",
                           "fontSize": 11,
@@ -23310,7 +23311,7 @@
                           "id": "4a9WC",
                           "fill": "$--text-muted",
                           "textGrowth": "fixed-width",
-                          "width": 230,
+                          "width": "fill_container",
                           "content": "RATION ASSIGNÉE",
                           "fontFamily": "Inter",
                           "fontSize": 11,
@@ -23320,6 +23321,8 @@
                           "type": "text",
                           "id": "wdFXx",
                           "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 51,
                           "content": "ACTIONS",
                           "fontFamily": "Inter",
                           "fontSize": 11,
@@ -23340,6 +23343,7 @@
                         },
                         "fill": "$--border-light"
                       },
+                      "gap": 16,
                       "padding": [
                         0,
                         20
@@ -23351,7 +23355,7 @@
                           "id": "e0vu6",
                           "fill": "$--text-primary",
                           "textGrowth": "fixed-width",
-                          "width": 210,
+                          "width": "fill_container",
                           "content": "Parcelle Alpha",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -23362,7 +23366,7 @@
                           "id": "lExbO",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 140,
+                          "width": "fill_container",
                           "content": "120 animaux",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -23411,7 +23415,7 @@
                           "id": "lVFZW",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 230,
+                          "width": "fill_container",
                           "content": "Ration Bovins Adultes",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -23459,6 +23463,7 @@
                         },
                         "fill": "$--border-light"
                       },
+                      "gap": 16,
                       "padding": [
                         0,
                         20
@@ -23470,7 +23475,7 @@
                           "id": "cNcbP",
                           "fill": "$--text-primary",
                           "textGrowth": "fixed-width",
-                          "width": 210,
+                          "width": "fill_container",
                           "content": "Parcelle Beta",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -23481,7 +23486,7 @@
                           "id": "Ezxaj",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 140,
+                          "width": "fill_container",
                           "content": "80 animaux",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -23530,7 +23535,7 @@
                           "id": "2OtNk",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 230,
+                          "width": "fill_container",
                           "content": "Ration Veaux",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -23578,6 +23583,7 @@
                         },
                         "fill": "$--border-light"
                       },
+                      "gap": 16,
                       "padding": [
                         0,
                         20
@@ -23589,7 +23595,7 @@
                           "id": "bYAvu",
                           "fill": "$--text-primary",
                           "textGrowth": "fixed-width",
-                          "width": 210,
+                          "width": "fill_container",
                           "content": "Parcelle Gamma",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -23600,7 +23606,7 @@
                           "id": "B7Du8",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 140,
+                          "width": "fill_container",
                           "content": "100 animaux",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -23649,7 +23655,7 @@
                           "id": "nmoWQ",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 230,
+                          "width": "fill_container",
                           "content": "Ration Mixte",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25392,6 +25398,7 @@
                       "width": "fill_container",
                       "height": 44,
                       "fill": "$--bg-secondary",
+                      "gap": 16,
                       "padding": [
                         0,
                         20
@@ -25403,7 +25410,7 @@
                           "id": "TKVFV",
                           "fill": "$--text-muted",
                           "textGrowth": "fixed-width",
-                          "width": 180,
+                          "width": "fill_container",
                           "content": "NOM",
                           "fontFamily": "Inter",
                           "fontSize": 11,
@@ -25425,7 +25432,7 @@
                           "id": "16UQ8",
                           "fill": "$--text-muted",
                           "textGrowth": "fixed-width",
-                          "width": 100,
+                          "width": "fill_container",
                           "content": "QUANTITÉ",
                           "fontFamily": "Inter",
                           "fontSize": 11,
@@ -25436,7 +25443,7 @@
                           "id": "IPDCR",
                           "fill": "$--text-muted",
                           "textGrowth": "fixed-width",
-                          "width": 80,
+                          "width": "fill_container",
                           "content": "UNITÉ",
                           "fontFamily": "Inter",
                           "fontSize": 11,
@@ -25447,7 +25454,7 @@
                           "id": "AjAfM",
                           "fill": "$--text-muted",
                           "textGrowth": "fixed-width",
-                          "width": 120,
+                          "width": "fill_container",
                           "content": "PRIX UNITAIRE",
                           "fontFamily": "Inter",
                           "fontSize": 11,
@@ -25458,7 +25465,7 @@
                           "id": "1vcNx",
                           "fill": "$--text-muted",
                           "textGrowth": "fixed-width",
-                          "width": 150,
+                          "width": "fill_container",
                           "content": "DATE PÉREMPTION",
                           "fontFamily": "Inter",
                           "fontSize": 11,
@@ -25479,6 +25486,8 @@
                           "type": "text",
                           "id": "hwDuq",
                           "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 51,
                           "content": "ACTIONS",
                           "fontFamily": "Inter",
                           "fontSize": 11,
@@ -25499,6 +25508,7 @@
                         },
                         "fill": "$--border-light"
                       },
+                      "gap": 16,
                       "padding": [
                         0,
                         20
@@ -25510,7 +25520,7 @@
                           "id": "NSlYq",
                           "fill": "$--text-primary",
                           "textGrowth": "fixed-width",
-                          "width": 180,
+                          "width": "fill_container",
                           "content": "Foin de luzerne",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25532,7 +25542,7 @@
                           "id": "CyoYf",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 100,
+                          "width": "fill_container",
                           "content": "150",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25543,7 +25553,7 @@
                           "id": "cTFQt",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 80,
+                          "width": "fill_container",
                           "content": "kg",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25554,7 +25564,7 @@
                           "id": "asj3s",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 120,
+                          "width": "fill_container",
                           "content": "8.50 MAD",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25565,7 +25575,7 @@
                           "id": "v3L3u",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 150,
+                          "width": "fill_container",
                           "content": "15/08/2026",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25606,6 +25616,7 @@
                         },
                         "fill": "$--border-light"
                       },
+                      "gap": 16,
                       "padding": [
                         0,
                         20
@@ -25617,7 +25628,7 @@
                           "id": "eo3z0",
                           "fill": "$--text-primary",
                           "textGrowth": "fixed-width",
-                          "width": 180,
+                          "width": "fill_container",
                           "content": "Oxytétracycline",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25639,7 +25650,7 @@
                           "id": "DFhdM",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 100,
+                          "width": "fill_container",
                           "content": "25",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25650,7 +25661,7 @@
                           "id": "orr0e",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 80,
+                          "width": "fill_container",
                           "content": "doses",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25661,7 +25672,7 @@
                           "id": "KRqnN",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 120,
+                          "width": "fill_container",
                           "content": "45.00 MAD",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25672,7 +25683,7 @@
                           "id": "9BhS8",
                           "fill": "$--status-danger",
                           "textGrowth": "fixed-width",
-                          "width": 150,
+                          "width": "fill_container",
                           "content": "01/05/2026",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25706,6 +25717,7 @@
                       "name": "sr3",
                       "width": "fill_container",
                       "height": 56,
+                      "gap": 16,
                       "padding": [
                         0,
                         20
@@ -25717,7 +25729,7 @@
                           "id": "a3IOS",
                           "fill": "$--text-primary",
                           "textGrowth": "fixed-width",
-                          "width": 180,
+                          "width": "fill_container",
                           "content": "Son de blé",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25739,7 +25751,7 @@
                           "id": "WDOrK",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 100,
+                          "width": "fill_container",
                           "content": "12",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25750,7 +25762,7 @@
                           "id": "3yWV9",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 80,
+                          "width": "fill_container",
                           "content": "kg",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25761,7 +25773,7 @@
                           "id": "HMHF3",
                           "fill": "$--text-muted",
                           "textGrowth": "fixed-width",
-                          "width": 120,
+                          "width": "fill_container",
                           "content": "3.20 MAD",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -25772,7 +25784,7 @@
                           "id": "m8Oi6",
                           "fill": "$--text-secondary",
                           "textGrowth": "fixed-width",
-                          "width": 150,
+                          "width": "fill_container",
                           "content": "30/06/2026",
                           "fontFamily": "Inter",
                           "fontSize": 14,
@@ -27813,6 +27825,7 @@
                     "thickness": 1,
                     "fill": "$--border-light"
                   },
+                  "gap": 12,
                   "padding": [
                     20,
                     24
@@ -27913,6 +27926,4140 @@
                           "fontFamily": "Inter",
                           "fontSize": 14,
                           "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "0Vskk",
+                      "name": "distBtn",
+                      "fill": "$--accent-secondary",
+                      "cornerRadius": 8,
+                      "gap": 8,
+                      "padding": [
+                        12,
+                        24
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "dOa1F",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "send",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--white"
+                        },
+                        {
+                          "type": "text",
+                          "id": "HtXbb",
+                          "fill": "$--white",
+                          "content": "Préparer une distribution",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "579n3",
+          "name": "RAT-04 Historique distributions alimentaires",
+          "clip": true,
+          "width": 1440,
+          "height": 900,
+          "fill": "$--bg-secondary",
+          "layout": "none",
+          "children": [
+            {
+              "id": "PwTwN",
+              "type": "ref",
+              "ref": "2fds0",
+              "width": 260,
+              "height": 900,
+              "name": "sidebarRat04",
+              "x": 0,
+              "y": 0,
+              "descendants": {
+                "4GFUn": {
+                  "height": "fit_content",
+                  "width": "fill_container",
+                  "x": 20,
+                  "y": 24
+                },
+                "85Frt": {
+                  "y": 84
+                },
+                "OP55P": {
+                  "height": "fit_content",
+                  "y": 116
+                },
+                "Uq7DL": {
+                  "height": "fit_content",
+                  "width": "fill_container",
+                  "y": 23
+                },
+                "tLpGI": {
+                  "x": 12,
+                  "y": 10
+                },
+                "1BmxC": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "n99V3": {
+                  "height": "fit_content",
+                  "width": "fill_container",
+                  "y": 65
+                },
+                "8Hbk3": {
+                  "x": 12,
+                  "y": 10
+                },
+                "5f2V5": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "kx5vM": {
+                  "height": "fit_content",
+                  "width": "fill_container",
+                  "y": 107
+                },
+                "dHXsc": {
+                  "x": 12,
+                  "y": 10
+                },
+                "XisRm": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "PMpKP": {
+                  "height": "fit_content",
+                  "width": "fill_container",
+                  "y": 149
+                },
+                "1wFwW": {
+                  "x": 12,
+                  "y": 10
+                },
+                "SFTa6": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "6davQ": {
+                  "height": "fit_content",
+                  "width": "fill_container",
+                  "y": 191
+                },
+                "qthOg": {
+                  "x": 12,
+                  "y": 10
+                },
+                "9Luh2": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "mBu6O": {
+                  "height": "fit_content",
+                  "width": "fill_container",
+                  "y": 233
+                },
+                "eb5b9": {
+                  "x": 12,
+                  "y": 10
+                },
+                "9yMat": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "Rdik3": {
+                  "height": "fit_content",
+                  "width": "fill_container",
+                  "y": 275
+                },
+                "JxDIe": {
+                  "x": 12,
+                  "y": 10
+                },
+                "0qjFX": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "MzpEZ": {
+                  "height": "fill_container",
+                  "width": "fill_container",
+                  "x": 20,
+                  "y": 431
+                },
+                "HjJjb": {
+                  "height": "fit_content",
+                  "width": "fill_container",
+                  "x": 20,
+                  "y": 826
+                },
+                "wUwcx": {
+                  "x": 12,
+                  "y": 16
+                },
+                "HRBYv": {
+                  "x": 9,
+                  "y": 9
+                },
+                "iTKXV": {
+                  "height": "fit_content",
+                  "width": "fill_container",
+                  "x": 56,
+                  "y": 18
+                },
+                "8apgG": {
+                  "y": 17
+                },
+                "Pf98M": {
+                  "x": 190,
+                  "y": 24
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "qd4Vg",
+              "x": 260,
+              "y": 0,
+              "name": "MainContent",
+              "width": 1180,
+              "height": 900,
+              "fill": "$--bg-secondary",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "v3xZ8",
+                  "name": "hdr",
+                  "width": 1116,
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "bAmkE",
+                      "name": "hdrLeft",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vycOx",
+                          "fill": "$--text-primary",
+                          "content": "Historique des distributions",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ovQw8",
+                          "fill": "$--text-secondary",
+                          "content": "Traçabilité complète des distributions alimentaires",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "0DjeQ",
+                      "name": "hdrRight",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "H1inj",
+                          "name": "exportBtn",
+                          "fill": "$--bg-card",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "align": "outside",
+                            "thickness": 1,
+                            "fill": "$--border-default"
+                          },
+                          "gap": 8,
+                          "padding": [
+                            10,
+                            16
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "gYPw2",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "download",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-secondary"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DeYJr",
+                              "fill": "$--text-secondary",
+                              "content": "Exporter",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dudZv",
+                  "name": "statsRow",
+                  "width": 1116,
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xbLXW",
+                      "name": "statCard1",
+                      "width": "fill_container",
+                      "fill": "$--bg-card",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-light"
+                      },
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QD5Wu",
+                          "fill": "$--text-muted",
+                          "content": "Total distributions",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "h401Z",
+                          "fill": "$--text-primary",
+                          "content": "89",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "EQVRf",
+                          "fill": "$--text-secondary",
+                          "content": "ce mois",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kQTXG",
+                      "name": "statCard2",
+                      "width": "fill_container",
+                      "fill": "$--bg-card",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-light"
+                      },
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Ve2h2",
+                          "fill": "$--text-muted",
+                          "content": "Coût total du mois",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "nbUeU",
+                          "fill": "$--accent-primary",
+                          "content": "24 830 MAD",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "aKduw",
+                          "fill": "$--text-secondary",
+                          "content": "avril 2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "3Crzl",
+                      "name": "statCard3",
+                      "width": "fill_container",
+                      "fill": "$--bg-card",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-light"
+                      },
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "alUR8",
+                          "fill": "$--text-muted",
+                          "content": "Jours sans distribution",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "9LBN2",
+                          "fill": "$--status-warning",
+                          "content": "2",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dfIyi",
+                          "fill": "$--text-secondary",
+                          "content": "ce mois",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FVVVa",
+                      "name": "statCard4",
+                      "width": "fill_container",
+                      "fill": "$--bg-card",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-light"
+                      },
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bSuO5",
+                          "fill": "$--text-muted",
+                          "content": "Animaux nourris / jour",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "eygzB",
+                          "fill": "$--text-primary",
+                          "content": "127",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "shFf1",
+                          "fill": "$--text-secondary",
+                          "content": "moyenne",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "nR2kq",
+                  "name": "filterRow",
+                  "width": 1116,
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jyri2",
+                      "name": "dateFrom",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KwtKM",
+                          "fill": "$--text-secondary",
+                          "content": "Du",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "OCnm8",
+                          "name": "dateFromInp",
+                          "width": 160,
+                          "height": 40,
+                          "fill": "$--bg-input",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "align": "outside",
+                            "thickness": 1,
+                            "fill": "$--border-default"
+                          },
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KIRMJ",
+                              "fill": "$--text-primary",
+                              "content": "01/04/2026",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "DKb4Z",
+                              "width": 14,
+                              "height": 14,
+                              "iconFontName": "calendar",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-muted"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uIcXb",
+                      "name": "dateTo",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "sAe8y",
+                          "fill": "$--text-secondary",
+                          "content": "Au",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "kQT29",
+                          "name": "dateToInp",
+                          "width": 160,
+                          "height": 40,
+                          "fill": "$--bg-input",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "align": "outside",
+                            "thickness": 1,
+                            "fill": "$--border-default"
+                          },
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "43vlH",
+                              "fill": "$--text-primary",
+                              "content": "20/04/2026",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "15bfO",
+                              "width": 14,
+                              "height": 14,
+                              "iconFontName": "calendar",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-muted"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "k5hDC",
+                      "name": "parcelleFilter",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "WTq2N",
+                          "fill": "$--text-secondary",
+                          "content": "Parcelle / Lot",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "KQStE",
+                          "name": "parcelleInp",
+                          "width": 200,
+                          "height": 40,
+                          "fill": "$--bg-input",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "align": "outside",
+                            "thickness": 1,
+                            "fill": "$--border-default"
+                          },
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZPpx0",
+                              "fill": "$--text-secondary",
+                              "content": "Toutes les parcelles",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "XnFR6",
+                              "width": 14,
+                              "height": 14,
+                              "iconFontName": "chevron-down",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-muted"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "F5c4b",
+                      "name": "filterBtn",
+                      "fill": "$--accent-primary",
+                      "cornerRadius": 8,
+                      "gap": 8,
+                      "padding": [
+                        10,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "f1zIM",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "search",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--white"
+                        },
+                        {
+                          "type": "text",
+                          "id": "iKdsj",
+                          "fill": "$--white",
+                          "content": "Filtrer",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1PLaq",
+                  "name": "distTable",
+                  "clip": true,
+                  "width": 1116,
+                  "height": "fill_container",
+                  "fill": "$--bg-card",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "outside",
+                    "thickness": 1,
+                    "fill": "$--border-light"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Ouu64",
+                      "name": "tblHdr",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "$--bg-secondary",
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KYNCF",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "DATE",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "tUMWh",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "PARCELLE / LOT",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "HISsY",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 180,
+                          "content": "RATION APPLIQUÉE",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "2ugUS",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "NB ANIMAUX",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "idNWf",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 130,
+                          "content": "COÛT TOTAL",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "bhmkd",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 100,
+                          "content": "STATUT",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Fl4sR",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "ACTIONS",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ChV2G",
+                      "name": "row1",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border-light"
+                      },
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "mJe8f",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "20/04/2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "1QqTk",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "Parcelle Nord",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "k5zXD",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 180,
+                          "content": "Ration Bovins Adultes",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "rbGU1",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "30",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "m8OWc",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 130,
+                          "content": "847.50 MAD",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "9GQcy",
+                          "name": "badge1",
+                          "width": 100,
+                          "fill": "#DCFCE7",
+                          "cornerRadius": 6,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JhJGW",
+                              "fill": "$--status-success",
+                              "content": "Confirmée",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "7wDCV",
+                          "name": "acts1",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "mhJPe",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "eye",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-muted"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TKA7T",
+                      "name": "row2",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border-light"
+                      },
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "n1NrD",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "19/04/2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "3bbmk",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "Parcelle Sud",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xdxhB",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 180,
+                          "content": "Ration Bovins Adultes",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "A2Lvp",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "28",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xbodj",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 130,
+                          "content": "791.00 MAD",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dNpRF",
+                          "name": "badge2",
+                          "width": 100,
+                          "fill": "#DCFCE7",
+                          "cornerRadius": 6,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tTePx",
+                              "fill": "$--status-success",
+                              "content": "Confirmée",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zdDlu",
+                          "name": "acts2",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "ET3f6",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "eye",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-muted"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "a30hI",
+                      "name": "row3",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border-light"
+                      },
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "fLI0l",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "19/04/2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "uiXQ2",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "Lot Veaux A",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Zn91w",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 180,
+                          "content": "Ration Veaux",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "YODrf",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "22",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "1KK95",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 130,
+                          "content": "180.40 MAD",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "y9RT4",
+                          "name": "badge3",
+                          "width": 100,
+                          "fill": "#DCFCE7",
+                          "cornerRadius": 6,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Kvohe",
+                              "fill": "$--status-success",
+                              "content": "Confirmée",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "oQt45",
+                          "name": "acts3",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "JtQVu",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "eye",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-muted"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AmasC",
+                      "name": "row4",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border-light"
+                      },
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "u4spK",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "18/04/2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kfepT",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "Parcelle Nord",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "JTF03",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 180,
+                          "content": "Ration Bovins Adultes",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "2tb0g",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "30",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "hhrW2",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 130,
+                          "content": "847.50 MAD",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "67iiV",
+                          "name": "badge4",
+                          "width": 100,
+                          "fill": "#DCFCE7",
+                          "cornerRadius": 6,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ww9k7",
+                              "fill": "$--status-success",
+                              "content": "Confirmée",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "c49tw",
+                          "name": "acts4",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "n7L9r",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "eye",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-muted"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kgYgK",
+                      "name": "row5",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border-light"
+                      },
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hBnVx",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "17/04/2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "6zoAC",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "Parcelle Est",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "HqOPW",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 180,
+                          "content": "Ration Mixte",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "HR0ag",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "25",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "vNpOS",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 130,
+                          "content": "245.00 MAD",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zQbWQ",
+                          "name": "badge5",
+                          "width": 100,
+                          "fill": "#FEF9C3",
+                          "cornerRadius": 6,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "QUd4A",
+                              "fill": "$--status-warning",
+                              "content": "Partielle",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "7WE8m",
+                          "name": "acts5",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "yRi4f",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "eye",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-muted"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pFTLV",
+                      "name": "missingDayRow",
+                      "width": "fill_container",
+                      "height": 48,
+                      "fill": "#FFFBEB",
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "KgT7E",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "triangle-alert",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--status-warning"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dr5tv",
+                          "fill": "$--status-warning",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "16/04/2026 — Aucune distribution enregistrée pour ce jour",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cuoFL",
+                          "name": "addDistBtn",
+                          "fill": "$--status-warning",
+                          "cornerRadius": 6,
+                          "gap": 6,
+                          "padding": [
+                            6,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "gPw1m",
+                              "width": 14,
+                              "height": 14,
+                              "iconFontName": "plus",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--white"
+                            },
+                            {
+                              "type": "text",
+                              "id": "h8LTd",
+                              "fill": "$--white",
+                              "content": "Enregistrer",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Oc8zm",
+                      "name": "row6",
+                      "width": "fill_container",
+                      "height": 56,
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NolPw",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "15/04/2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "2noGh",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "Parcelle Sud",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "4tBJc",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 180,
+                          "content": "Ration Bovins Adultes",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ju8W4",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": 110,
+                          "content": "28",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xFmRG",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 130,
+                          "content": "791.00 MAD",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "5C9n6",
+                          "name": "badge6",
+                          "width": 100,
+                          "fill": "#DCFCE7",
+                          "cornerRadius": 6,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nnRxq",
+                              "fill": "$--status-success",
+                              "content": "Confirmée",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "fTNus",
+                          "name": "acts6",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "oRWIt",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "eye",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--text-muted"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "5hPdN",
+          "name": "RAT-03 Formulaire distribution ration",
+          "clip": true,
+          "width": 1440,
+          "height": 900,
+          "fill": "$--bg-secondary",
+          "layout": "none",
+          "children": [
+            {
+              "id": "h7B8B",
+              "type": "ref",
+              "ref": "2fds0",
+              "width": 260,
+              "height": 900,
+              "name": "sidebar",
+              "x": 0,
+              "y": 0,
+              "layoutPosition": "absolute",
+              "descendants": {
+                "4GFUn": {
+                  "width": "fill_container",
+                  "x": 20,
+                  "y": 24,
+                  "height": "fit_content"
+                },
+                "85Frt": {
+                  "y": 84
+                },
+                "OP55P": {
+                  "height": "fit_content",
+                  "y": 116
+                },
+                "Uq7DL": {
+                  "width": "fill_container",
+                  "y": 23,
+                  "height": "fit_content"
+                },
+                "tLpGI": {
+                  "x": 12,
+                  "y": 10
+                },
+                "1BmxC": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "n99V3": {
+                  "width": "fill_container",
+                  "y": 65,
+                  "height": "fit_content"
+                },
+                "8Hbk3": {
+                  "x": 12,
+                  "y": 10
+                },
+                "5f2V5": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "kx5vM": {
+                  "width": "fill_container",
+                  "y": 107,
+                  "height": "fit_content"
+                },
+                "dHXsc": {
+                  "x": 12,
+                  "y": 10
+                },
+                "XisRm": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "PMpKP": {
+                  "width": "fill_container",
+                  "y": 149,
+                  "height": "fit_content"
+                },
+                "1wFwW": {
+                  "x": 12,
+                  "y": 10
+                },
+                "SFTa6": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "6davQ": {
+                  "width": "fill_container",
+                  "y": 191,
+                  "height": "fit_content"
+                },
+                "qthOg": {
+                  "x": 12,
+                  "y": 10
+                },
+                "9Luh2": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "mBu6O": {
+                  "width": "fill_container",
+                  "y": 233,
+                  "height": "fit_content"
+                },
+                "eb5b9": {
+                  "x": 12,
+                  "y": 10
+                },
+                "9yMat": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "Rdik3": {
+                  "width": "fill_container",
+                  "y": 275,
+                  "height": "fit_content"
+                },
+                "JxDIe": {
+                  "x": 12,
+                  "y": 10
+                },
+                "0qjFX": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "MzpEZ": {
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "x": 20,
+                  "y": 431
+                },
+                "HjJjb": {
+                  "width": "fill_container",
+                  "x": 20,
+                  "y": 826,
+                  "height": "fit_content"
+                },
+                "wUwcx": {
+                  "x": 12,
+                  "y": 16
+                },
+                "HRBYv": {
+                  "x": 9,
+                  "y": 9
+                },
+                "iTKXV": {
+                  "width": "fill_container",
+                  "x": 56,
+                  "y": 18,
+                  "height": "fit_content"
+                },
+                "8apgG": {
+                  "y": 17
+                },
+                "Pf98M": {
+                  "x": 190,
+                  "y": 24
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "YmuMq",
+              "layoutPosition": "absolute",
+              "x": 260,
+              "y": 0,
+              "name": "main",
+              "width": 1180,
+              "height": 900,
+              "fill": "$--bg-secondary",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": [
+                16,
+                24
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "H5CJ2",
+                  "name": "hdr",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "BizWV",
+                      "name": "hdrLeft",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Z9iUe",
+                          "name": "hdrTitle",
+                          "fill": "$--text-primary",
+                          "content": "Distribution de ration",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "UMEQI",
+                          "name": "hdrSub",
+                          "fill": "$--text-secondary",
+                          "content": "Préparer et confirmer la distribution du jour",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TkuBG",
+                      "name": "hdrRight",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "aez0o",
+                          "name": "backIcon",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "arrow-left",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-secondary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "4tS2Q",
+                          "name": "backTxt",
+                          "fill": "$--text-secondary",
+                          "content": "Annuler",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1eIUb",
+                  "name": "formCard",
+                  "width": "fill_container",
+                  "fill": "$--bg-card",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "outside",
+                    "thickness": 1,
+                    "fill": "$--border-light"
+                  },
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "2Tooe",
+                      "name": "formTitle",
+                      "fill": "$--text-primary",
+                      "content": "Paramètres de distribution",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rh7SC",
+                      "name": "row1",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "U3DAk",
+                          "name": "parcelleField",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JGLNb",
+                              "name": "parcelleLabel",
+                              "fill": "$--text-secondary",
+                              "content": "Parcelle ou lot cible",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "PHrUw",
+                              "name": "parcelleInput",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "$--bg-input",
+                              "cornerRadius": 8,
+                              "stroke": {
+                                "align": "outside",
+                                "thickness": 1,
+                                "fill": "$--border-focus"
+                              },
+                              "padding": [
+                                0,
+                                14
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "vOHsS",
+                                  "name": "parcelleVal",
+                                  "fill": "$--text-primary",
+                                  "content": "Parcelle Nord",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "icon_font",
+                                  "id": "qkaTu",
+                                  "name": "parcelleChevron",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "chevron-down",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$--text-secondary"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CAmk7",
+                          "name": "dateField",
+                          "width": 200,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "DGeo1",
+                              "name": "dateLabel",
+                              "fill": "$--text-secondary",
+                              "content": "Date de distribution",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "vyw9E",
+                              "name": "dateInput",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "$--bg-input",
+                              "cornerRadius": 8,
+                              "stroke": {
+                                "align": "outside",
+                                "thickness": 1,
+                                "fill": "$--border-default"
+                              },
+                              "padding": [
+                                0,
+                                14
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "IGKRx",
+                                  "name": "dateVal",
+                                  "fill": "$--text-primary",
+                                  "content": "20/04/2026",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "icon_font",
+                                  "id": "2RtpJ",
+                                  "name": "dateIcon",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "calendar",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$--text-secondary"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vunFU",
+                          "name": "animField",
+                          "width": 160,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "2YwXW",
+                              "name": "animLabel",
+                              "fill": "$--text-secondary",
+                              "content": "Nombre d'animaux",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "8yJ6H",
+                              "name": "animInput",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "$--bg-input",
+                              "cornerRadius": 8,
+                              "stroke": {
+                                "align": "outside",
+                                "thickness": 1,
+                                "fill": "$--border-default"
+                              },
+                              "padding": [
+                                0,
+                                14
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ej34t",
+                                  "name": "animVal",
+                                  "fill": "$--text-primary",
+                                  "content": "30",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yq6AC",
+                      "name": "row2",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "1yMWm",
+                          "name": "rationField",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "xoD7T",
+                              "name": "rationLabel",
+                              "fill": "$--text-secondary",
+                              "content": "Ration appliquée",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "2gb0I",
+                              "name": "rationInput",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "$--bg-secondary",
+                              "cornerRadius": 8,
+                              "stroke": {
+                                "align": "outside",
+                                "thickness": 1,
+                                "fill": "$--border-default"
+                              },
+                              "padding": [
+                                0,
+                                14
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "GNgs2",
+                                  "name": "rationVal",
+                                  "fill": "$--text-primary",
+                                  "content": "Ration Bovins Adultes — Adulte",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "qxA55",
+                                  "name": "rationBadge",
+                                  "fill": "#DCFCE7",
+                                  "cornerRadius": 6,
+                                  "padding": [
+                                    3,
+                                    8
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "u65zJ",
+                                      "name": "rationBadgeTxt",
+                                      "fill": "$--status-success",
+                                      "content": "Chargée auto",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EZO6U",
+                  "name": "calcCard",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$--bg-card",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "outside",
+                    "thickness": 1,
+                    "fill": "$--border-light"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "usK08",
+                      "name": "calcHdr",
+                      "width": "fill_container",
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-light"
+                      },
+                      "padding": [
+                        16,
+                        20
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nkt3Z",
+                          "name": "calcHdrTitle",
+                          "fill": "$--text-primary",
+                          "content": "Calcul des quantités à préparer",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bNJPD",
+                          "name": "calcHdrInfo",
+                          "gap": 6,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "TNZDK",
+                              "name": "infoIcon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "info",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--status-info"
+                            },
+                            {
+                              "type": "text",
+                              "id": "3aur6",
+                              "name": "infoTxt",
+                              "fill": "$--text-secondary",
+                              "content": "Basé sur 30 animaux × 1 jour",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BNzvd",
+                      "name": "tblHdr",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "$--bg-secondary",
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ZjiXa",
+                          "name": "thIngredient",
+                          "width": 200,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "T7Orh",
+                              "name": "thIngredientTxt",
+                              "fill": "$--text-muted",
+                              "content": "INGRÉDIENT",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "76GrN",
+                          "name": "thQte",
+                          "width": 130,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "82wyx",
+                              "name": "thQteTxt",
+                              "fill": "$--text-muted",
+                              "content": "QTÉ/TÊTE/JOUR",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Dir5Y",
+                          "name": "thTotal",
+                          "width": 150,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "yucVb",
+                              "name": "thTotalTxt",
+                              "fill": "$--accent-primary",
+                              "content": "TOTAL À PRÉPARER",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gdFox",
+                          "name": "thStock",
+                          "width": 130,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ycyMJ",
+                              "name": "thStockTxt",
+                              "fill": "$--text-muted",
+                              "content": "STOCK DISPO",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LHlUF",
+                          "name": "thRestant",
+                          "width": 130,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "676eV",
+                              "name": "thRestantTxt",
+                              "fill": "$--text-muted",
+                              "content": "STOCK RESTANT",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "SuPBU",
+                          "name": "thStatut",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JXlcc",
+                              "name": "thStatutTxt",
+                              "fill": "$--text-muted",
+                              "content": "STATUT",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QHapu",
+                      "name": "dataRow1",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-light"
+                      },
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "WcXq3",
+                          "name": "r1c1",
+                          "width": 200,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "RRaVz",
+                              "name": "r1c1txt",
+                              "fill": "$--text-primary",
+                              "content": "Maïs grain",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "IhLbh",
+                          "name": "r1c2",
+                          "width": 130,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZeNk1",
+                              "name": "r1c2txt",
+                              "fill": "$--text-secondary",
+                              "content": "2.5 kg",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "3iSS7",
+                          "name": "r1c3",
+                          "width": 150,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "3tSuQ",
+                              "name": "r1c3txt",
+                              "fill": "$--accent-primary",
+                              "content": "75 kg",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "v0OCb",
+                          "name": "r1c4",
+                          "width": 130,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dROWu",
+                              "name": "r1c4txt",
+                              "fill": "$--text-secondary",
+                              "content": "245 kg",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Sumfa",
+                          "name": "r1c5",
+                          "width": 130,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "HRauh",
+                              "name": "r1c5txt",
+                              "fill": "$--text-secondary",
+                              "content": "170 kg",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Lt5Aq",
+                          "name": "r1c6",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Vc2kC",
+                              "name": "r1badge",
+                              "fill": "#DCFCE7",
+                              "cornerRadius": 6,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "py6bn",
+                                  "name": "r1badgeTxt",
+                                  "fill": "$--status-success",
+                                  "content": "OK",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qgkdB",
+                      "name": "dataRow2",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-light"
+                      },
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "4nRa6",
+                          "name": "r2c1",
+                          "width": 200,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "IYUnY",
+                              "name": "r2c1txt",
+                              "fill": "$--text-primary",
+                              "content": "Son de blé",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "4byF7",
+                          "name": "r2c2",
+                          "width": 130,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "PFOit",
+                              "name": "r2c2txt",
+                              "fill": "$--text-secondary",
+                              "content": "1.0 kg",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "5rO84",
+                          "name": "r2c3",
+                          "width": 150,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "xjTb8",
+                              "name": "r2c3txt",
+                              "fill": "$--accent-primary",
+                              "content": "30 kg",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "oq3oI",
+                          "name": "r2c4",
+                          "width": 130,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vR5bO",
+                              "name": "r2c4txt",
+                              "fill": "$--text-secondary",
+                              "content": "180 kg",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LXbp5",
+                          "name": "r2c5",
+                          "width": 130,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "LqDIj",
+                              "name": "r2c5txt",
+                              "fill": "$--text-secondary",
+                              "content": "150 kg",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "9xN1E",
+                          "name": "r2c6",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "upio7",
+                              "name": "r2badge",
+                              "fill": "#DCFCE7",
+                              "cornerRadius": 6,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "SGH7x",
+                                  "name": "r2badgeTxt",
+                                  "fill": "$--status-success",
+                                  "content": "OK",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Dei0j",
+                      "name": "dataRow3",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-light"
+                      },
+                      "gap": 16,
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "xhXam",
+                          "name": "r3c1",
+                          "width": 200,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "XDDPP",
+                              "name": "r3c1txt",
+                              "fill": "$--text-primary",
+                              "content": "Tourteau soja",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rTKPU",
+                          "name": "r3c2",
+                          "width": 130,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "LkOEQ",
+                              "name": "r3c2txt",
+                              "fill": "$--text-secondary",
+                              "content": "0.8 kg",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "BrOcG",
+                          "name": "r3c3",
+                          "width": 150,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Pf9ij",
+                              "name": "r3c3txt",
+                              "fill": "$--accent-primary",
+                              "content": "24 kg",
+                              "fontFamily": "DM Sans",
+                              "fontSize": 15,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "J4G9k",
+                          "name": "r3c4",
+                          "width": 130,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "d4Wyg",
+                              "name": "r3c4txt",
+                              "fill": "$--status-danger",
+                              "content": "18 kg",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "BTPP4",
+                          "name": "r3c5",
+                          "width": 130,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FP6j0",
+                              "name": "r3c5txt",
+                              "fill": "$--status-danger",
+                              "content": "-6 kg",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hvGGM",
+                          "name": "r3c6",
+                          "width": "fill_container",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "uXZOe",
+                              "name": "r3badge",
+                              "fill": "#FEE2E2",
+                              "cornerRadius": 6,
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "fT3Kx",
+                                  "name": "r3badgeTxt",
+                                  "fill": "$--status-danger",
+                                  "content": "INSUFFISANT",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FqBTV",
+                      "name": "alertBanner",
+                      "width": "fill_container",
+                      "fill": "#FEF2F2",
+                      "gap": 12,
+                      "padding": [
+                        12,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "JM37L",
+                          "name": "alertIcon",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "triangle-alert",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--status-danger"
+                        },
+                        {
+                          "type": "text",
+                          "id": "8JaTD",
+                          "name": "alertTxt",
+                          "fill": "$--status-danger",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Stock insuffisant pour Tourteau soja — manque 6 kg. Veuillez approvisionner avant de confirmer.",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "xaJdv",
+                  "name": "footer",
+                  "width": "fill_container",
+                  "fill": "$--bg-card",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "outside",
+                    "thickness": 1,
+                    "fill": "$--border-light"
+                  },
+                  "padding": [
+                    16,
+                    24
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "l4wGW",
+                      "name": "footerLeft",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rSivs",
+                          "name": "footerCost",
+                          "fill": "$--text-secondary",
+                          "content": "Coût total distribution : 847.50 MAD",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "e37Js",
+                          "name": "footerSub",
+                          "fill": "$--text-muted",
+                          "content": "(30 animaux × 28.25 MAD/tête)",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FY2dD",
+                      "name": "footerRight",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "e2262",
+                          "name": "confirmBtn",
+                          "fill": "#9CA3AF",
+                          "cornerRadius": 8,
+                          "gap": 8,
+                          "padding": [
+                            12,
+                            24
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "huKeR",
+                              "name": "confirmIcon",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "circle-check",
+                              "iconFontFamily": "lucide",
+                              "fill": "$--white"
+                            },
+                            {
+                              "type": "text",
+                              "id": "PFNgl",
+                              "name": "confirmTxt",
+                              "fill": "$--white",
+                              "content": "Confirmer la distribution",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "FYKt9",
+                          "name": "tooltipTxt",
+                          "fill": "$--text-muted",
+                          "content": "Stock insuffisant",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ZCmkg",
+          "name": "STK-03 Historique mouvements stock",
+          "clip": true,
+          "width": 1440,
+          "height": 900,
+          "fill": "$--bg-secondary",
+          "layout": "none",
+          "children": [
+            {
+              "id": "8X2vX",
+              "type": "ref",
+              "ref": "2fds0",
+              "width": 260,
+              "height": 900,
+              "name": "sidebar",
+              "x": 0,
+              "y": 0,
+              "layoutPosition": "absolute",
+              "descendants": {
+                "4GFUn": {
+                  "width": "fill_container",
+                  "x": 20,
+                  "y": 24,
+                  "height": "fit_content"
+                },
+                "85Frt": {
+                  "y": 84
+                },
+                "OP55P": {
+                  "height": "fit_content",
+                  "y": 116
+                },
+                "Uq7DL": {
+                  "width": "fill_container",
+                  "y": 23,
+                  "height": "fit_content"
+                },
+                "tLpGI": {
+                  "x": 12,
+                  "y": 10
+                },
+                "1BmxC": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "n99V3": {
+                  "width": "fill_container",
+                  "y": 65,
+                  "height": "fit_content"
+                },
+                "8Hbk3": {
+                  "x": 12,
+                  "y": 10
+                },
+                "5f2V5": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "kx5vM": {
+                  "width": "fill_container",
+                  "y": 107,
+                  "height": "fit_content"
+                },
+                "dHXsc": {
+                  "x": 12,
+                  "y": 10
+                },
+                "XisRm": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "PMpKP": {
+                  "width": "fill_container",
+                  "y": 149,
+                  "height": "fit_content"
+                },
+                "1wFwW": {
+                  "x": 12,
+                  "y": 10
+                },
+                "SFTa6": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "6davQ": {
+                  "width": "fill_container",
+                  "y": 191,
+                  "height": "fit_content"
+                },
+                "qthOg": {
+                  "x": 12,
+                  "y": 10
+                },
+                "9Luh2": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "mBu6O": {
+                  "width": "fill_container",
+                  "y": 233,
+                  "height": "fit_content"
+                },
+                "eb5b9": {
+                  "x": 12,
+                  "y": 10
+                },
+                "9yMat": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "Rdik3": {
+                  "width": "fill_container",
+                  "y": 275,
+                  "height": "fit_content"
+                },
+                "JxDIe": {
+                  "x": 12,
+                  "y": 10
+                },
+                "0qjFX": {
+                  "x": 44,
+                  "y": 11.5
+                },
+                "MzpEZ": {
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "x": 20,
+                  "y": 431
+                },
+                "HjJjb": {
+                  "width": "fill_container",
+                  "x": 20,
+                  "y": 826,
+                  "height": "fit_content"
+                },
+                "wUwcx": {
+                  "x": 12,
+                  "y": 16
+                },
+                "HRBYv": {
+                  "x": 9,
+                  "y": 9
+                },
+                "iTKXV": {
+                  "width": "fill_container",
+                  "x": 56,
+                  "y": 18,
+                  "height": "fit_content"
+                },
+                "8apgG": {
+                  "y": 17
+                },
+                "Pf98M": {
+                  "x": 190,
+                  "y": 24
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "Ul8ru",
+              "layoutPosition": "absolute",
+              "x": 260,
+              "y": 0,
+              "name": "main",
+              "width": 1180,
+              "height": 900,
+              "fill": "$--bg-secondary",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "o5W6E",
+                  "name": "hdr",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "8Cikx",
+                      "name": "hdrLeft",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "w6RpO",
+                          "fill": "$--text-primary",
+                          "content": "Historique des mouvements",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YpbJ8",
+                          "name": "badge",
+                          "fill": "$--bg-card",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "align": "outside",
+                            "thickness": 1,
+                            "fill": "$--border-default"
+                          },
+                          "padding": [
+                            6,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TidUl",
+                              "fill": "$--text-secondary",
+                              "content": "Maïs grain — Aliment",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "J51Cm",
+                      "name": "backBtn",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "GoEtD",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "arrow-left",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-secondary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "BIuRV",
+                          "fill": "$--text-secondary",
+                          "content": "Retour au stock",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PO6CU",
+                  "name": "cardsRow",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qADS7",
+                      "name": "card1",
+                      "width": "fill_container",
+                      "fill": "$--bg-card",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-light"
+                      },
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DcqQM",
+                          "fill": "$--text-muted",
+                          "content": "Stock actuel",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "RuKNZ",
+                          "fill": "$--accent-primary",
+                          "content": "245 kg",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sQlSs",
+                      "name": "card2",
+                      "width": "fill_container",
+                      "fill": "$--bg-card",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-light"
+                      },
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qpx3O",
+                          "fill": "$--text-muted",
+                          "content": "Total entrées",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZYMHY",
+                          "fill": "$--status-success",
+                          "content": "+820 kg",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cCxgS",
+                      "name": "card3",
+                      "width": "fill_container",
+                      "fill": "$--bg-card",
+                      "cornerRadius": 12,
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-light"
+                      },
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "8sP4a",
+                          "fill": "$--text-muted",
+                          "content": "Total sorties",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "1R7sn",
+                          "fill": "$--status-danger",
+                          "content": "-575 kg",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VkcOs",
+                  "name": "filterRow",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "EmbKn",
+                      "name": "dateFrom",
+                      "width": 160,
+                      "height": 40,
+                      "fill": "$--bg-input",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-default"
+                      },
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Mj8bA",
+                          "fill": "$--text-muted",
+                          "content": "Date début",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "1qWBg",
+                      "name": "dateTo",
+                      "width": 160,
+                      "height": 40,
+                      "fill": "$--bg-input",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-default"
+                      },
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "7NwfP",
+                          "fill": "$--text-muted",
+                          "content": "Date fin",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AFdtp",
+                      "name": "typeDropdown",
+                      "width": 180,
+                      "height": 40,
+                      "fill": "$--bg-input",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "align": "outside",
+                        "thickness": 1,
+                        "fill": "$--border-default"
+                      },
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OaBFc",
+                          "fill": "$--text-muted",
+                          "content": "Type d'opération",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "bdV9q",
+                          "width": 14,
+                          "height": 14,
+                          "iconFontName": "chevron-down",
+                          "iconFontFamily": "lucide",
+                          "fill": "$--text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "36XRv",
+                      "name": "filterBtn",
+                      "fill": "$--accent-primary",
+                      "cornerRadius": 8,
+                      "padding": [
+                        10,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "X3zbP",
+                          "fill": "$--white",
+                          "content": "Filtrer",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SK5h9",
+                  "name": "tbl",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$--bg-card",
+                  "cornerRadius": 12,
+                  "stroke": {
+                    "align": "outside",
+                    "thickness": 1,
+                    "fill": "$--border-light"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "kcXEq",
+                      "name": "thdr",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "$--bg-secondary",
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "6uwZy",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 130,
+                          "content": "DATE",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "YV7KL",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 180,
+                          "content": "TYPE OPÉRATION",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ekHa7",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "RÉFÉRENCE",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "T7vcU",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "QTÉ ENTRÉE",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "RTy9d",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "QTÉ SORTIE",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "0XOD7",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "SOLDE",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gq0x3",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "NOTES",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "P7SUy",
+                      "name": "r1",
+                      "width": "fill_container",
+                      "height": 52,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border-light"
+                      },
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KD3sJ",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 130,
+                          "content": "20/04/2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "6T1LA",
+                          "name": "b1",
+                          "width": 180,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "vMiEo",
+                              "name": "b1badge",
+                              "fill": "#DCFCE7",
+                              "cornerRadius": 6,
+                              "padding": [
+                                3,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "BNk1z",
+                                  "fill": "$--status-success",
+                                  "content": "Approvisionnement",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "ye3Xy",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "BON-2026-041",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "F0Hpl",
+                          "fill": "$--status-success",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "+200 kg",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZR0RV",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "—",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "U6ky0",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "245 kg",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "P82aI",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Livraison fournisseur",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MrGVq",
+                      "name": "r2",
+                      "width": "fill_container",
+                      "height": 52,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border-light"
+                      },
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "G8Q7E",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 130,
+                          "content": "19/04/2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "TQALg",
+                          "name": "b2",
+                          "width": 180,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "p9CJb",
+                              "name": "b2badge",
+                              "fill": "#FEF9C3",
+                              "cornerRadius": 6,
+                              "padding": [
+                                3,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "m9Qlv",
+                                  "fill": "$--status-warning",
+                                  "content": "Distribution ration",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "l7snA",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "DIST-2026-089",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "R8yCR",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "—",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Z61KH",
+                          "fill": "$--status-danger",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "-75 kg",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "okDxE",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "45 kg",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "bXmhN",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Parcelle Nord — 30 têtes",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZZhjw",
+                      "name": "r3",
+                      "width": "fill_container",
+                      "height": 52,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border-light"
+                      },
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "0ZTEL",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 130,
+                          "content": "18/04/2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dnHDx",
+                          "name": "b3",
+                          "width": 180,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "vqoQF",
+                              "name": "b3badge",
+                              "fill": "#FEF9C3",
+                              "cornerRadius": 6,
+                              "padding": [
+                                3,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "OGInC",
+                                  "fill": "$--status-warning",
+                                  "content": "Distribution ration",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "uJaTn",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "DIST-2026-088",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ETEWg",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "—",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "GhSUc",
+                          "fill": "$--status-danger",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "-75 kg",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "OsDCt",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "120 kg",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KdDgY",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Parcelle Sud — 30 têtes",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "9s4GN",
+                      "name": "r4",
+                      "width": "fill_container",
+                      "height": 52,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border-light"
+                      },
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RqdYG",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 130,
+                          "content": "17/04/2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WqYwx",
+                          "name": "b4",
+                          "width": 180,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "UxfqJ",
+                              "name": "b4badge",
+                              "fill": "#DBEAFE",
+                              "cornerRadius": 6,
+                              "padding": [
+                                3,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "yvHkT",
+                                  "fill": "$--status-info",
+                                  "content": "Traitement vét.",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "qF140",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "VET-2026-012",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "y0GN2",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "—",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "TT5Gg",
+                          "fill": "$--status-danger",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "-5 kg",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "QxRVa",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "195 kg",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Msaqn",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Traitement lot B",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zPbIS",
+                      "name": "r5",
+                      "width": "fill_container",
+                      "height": 52,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$--border-light"
+                      },
+                      "padding": [
+                        0,
+                        20
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "I1oQU",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 130,
+                          "content": "15/04/2026",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "s78Rj",
+                          "name": "b5",
+                          "width": 180,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "4g9g5",
+                              "name": "b5badge",
+                              "fill": "#DCFCE7",
+                              "cornerRadius": 6,
+                              "padding": [
+                                3,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "V0qiZ",
+                                  "fill": "$--status-success",
+                                  "content": "Approvisionnement",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "n8kqF",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "BON-2026-038",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "WNXVK",
+                          "fill": "$--status-success",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "+200 kg",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "CFmlR",
+                          "fill": "$--text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "—",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "CWwP9",
+                          "fill": "$--text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 120,
+                          "content": "200 kg",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "3QqWO",
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Stock initial",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
                         }
                       ]
                     }
