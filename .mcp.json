@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "jira": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@aashari/mcp-server-atlassian-jira"],
+      "env": {
+        "ATLASSIAN_JIRA_BASE_URL": "https://cmcdrarga.atlassian.net",
+        "ATLASSIAN_JIRA_USERNAME": "imyounessaylal@gmail.com",
+        "ATLASSIAN_JIRA_API_TOKEN": "${ATLASSIAN_JIRA_API_TOKEN}"
+      }
+    }
+  }
+}

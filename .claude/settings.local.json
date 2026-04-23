@@ -1,9 +1,20 @@
 {
+  "env": {
+    "ATLASSIAN_JIRA_BASE_URL": "https://cmcdrarga.atlassian.net",
+    "ATLASSIAN_JIRA_USERNAME": "imyounessaylal@gmail.com",
+    "ATLASSIAN_JIRA_API_TOKEN": "${ATLASSIAN_JIRA_API_TOKEN}"
+  },
   "permissions": {
     "allow": [
       "Read(//c/Users/Youness/.claude/plugins/cache/ui-ux-pro-max-skill/ui-ux-pro-max/2.0.1/**)",
       "Bash(python scripts/search.py \"SaaS agriculture farm management professional clean\" --design-system -p \"BoviTrack\")",
-      "Bash(python scripts/search.py \"landing page hero features pricing testimonial\" --domain landing)"
+      "Bash(python scripts/search.py \"landing page hero features pricing testimonial\" --domain landing)",
+      "Skill(update-config)",
+      "mcp__jira__jira_get",
+      "mcp__jira__jira_post"
     ]
-  }
+  },
+  "enabledMcpjsonServers": [
+    "jira"
+  ]
 }
